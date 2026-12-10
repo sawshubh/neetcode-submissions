@@ -1,0 +1,18 @@
+class Solution:
+    def search(self, nums: List[int], target: int) -> int:
+        left = 0
+        right = len(nums) - 1
+        while left <= right:
+            mid = (left + right) // 2
+            print(nums[mid])
+            if nums[mid] == target:
+                return mid
+
+            if nums[mid] > target:
+                left += 1
+            else:
+                right -= 1
+
+        return -1
+             
+            
